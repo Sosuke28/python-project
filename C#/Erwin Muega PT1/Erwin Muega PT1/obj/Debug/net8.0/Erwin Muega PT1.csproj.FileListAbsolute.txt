@@ -1,0 +1,14 @@
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\bin\Debug\net8.0\Erwin Muega PT1.exe
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\bin\Debug\net8.0\Erwin Muega PT1.deps.json
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\bin\Debug\net8.0\Erwin Muega PT1.runtimeconfig.json
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\bin\Debug\net8.0\Erwin Muega PT1.dll
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\bin\Debug\net8.0\Erwin Muega PT1.pdb
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\obj\Debug\net8.0\Erwin Muega PT1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\obj\Debug\net8.0\Erwin Muega PT1.AssemblyInfoInputs.cache
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\obj\Debug\net8.0\Erwin Muega PT1.AssemblyInfo.cs
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\obj\Debug\net8.0\Erwin Muega PT1.csproj.CoreCompileInputs.cache
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\obj\Debug\net8.0\Erwin Muega PT1.dll
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\obj\Debug\net8.0\refint\Erwin Muega PT1.dll
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\obj\Debug\net8.0\Erwin Muega PT1.pdb
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\obj\Debug\net8.0\Erwin Muega PT1.genruntimeconfig.cache
+C:\Users\muega\Desktop\C#\Erwin Muega PT1\Erwin Muega PT1\obj\Debug\net8.0\ref\Erwin Muega PT1.dll

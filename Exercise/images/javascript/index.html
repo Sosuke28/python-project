@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+   
+</head>
+<body>
+        <input type="text" id="fs" placeholder="pangalan"><br>
+        <input type="text" id="cs" >
+        
+        <button type="button" onclick="MyFunction()">sagot</button>
+        <p id="results"></p>
+
+        <P id="vari">var</P>
+        <P id="info">Info</P>
+        <p id="garde">grade</p>
+
+        <p id="com">com</p>
+        <script>
+            
+           // document.getElementById("p").innerHTML = 10 + 8;
+            //get the value of id in html tags  (getElementById)
+        function MyFunction(){
+
+            const InputElement = document.getElementById("fs"); 
+            const second = document.getElementById("cs");
+            //kinuha ang tinayp sa text
+
+            const Inputtext = InputElement.value;
+            const Sec = second.value;
+            //pinasa ang dito ang text
+
+            console.log("user name is " , Inputtext); // sa loob ng browser
+            document.getElementById("results").innerHTML = Inputtext + Sec;
+            //output ng element
+        }
+         
+            /* var a = 10;
+            a++
+             pag taas ng number na nasa varible */
+            document.getElementById("vari").innerHTML = Math.round(15.6);
+
+            //math.random generate random number
+            //math.round generate  nearest number by decimal
+            //object {}, array [],
+            //pop remove last item in the array
+            //push add new varible in the array
+            // object pag sasama ng mga varibles
+            //splice adding to the asign index value
+            //sort() the elements goes to alphabethical, reverse labaligtaran ng sort
+            //concat() combined the two array
+            var color = ["gray", "blue", "red", "orange", "yellow"];
+            var numb = ["one", "two", "three", "four", "five"];
+            var equal = color.concat(numb);
+            document.getElementById("info").innerHTML = equal;
+
+            
+            var gr = 78;
+            //condition 
+            if(gr >= 90){
+                document.writeln("Great")
+            }
+            else if(gr >= 85){
+                document.writeln("Good")
+            }
+            else if(gr >= 80){
+                document.writeln("nice")
+            }
+            else{
+                document.writeln("Bad")
+            }
+
+            //comparison operator true or false
+            var e = 5;
+            document.getElementById("com").innerHTML = (e == 7);
+        </script>
+       
+
+</body>
+</html>

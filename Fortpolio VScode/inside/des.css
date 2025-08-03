@@ -1,0 +1,41 @@
+form{
+    background-color: rgb(86, 106, 221);
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    margin-top: 25%;
+    margin-left: 20%;
+    margin-right: 20%;
+    padding-right: 10px;
+    padding-left: 50px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    border-radius: 10px;
+}
+h1{
+    margin: 50px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: rgb(86, 106, 221);
+    margin-left: 25%;
+    margin-right: 25%;
+    border-radius: 5%;
+    color: white;
+}
+.email{
+    color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-size: 20px;
+}
+.password{
+    color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-size: 20px;
+}

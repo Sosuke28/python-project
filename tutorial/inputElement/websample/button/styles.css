@@ -1,0 +1,91 @@
+.request{
+    background-color: black;
+    color: white;
+    border-radius: 2px;
+    cursor: pointer;
+    border: none;
+    margin-right: 20px;
+    transition: background-color 1s;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-left: 10px;
+
+}
+.request:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+.request:active{
+    color: rgb(22, 15, 2);
+    opacity: 0.5;
+}
+
+.add{
+    background-color: rgb(255, 216, 20);
+    color: black;
+    height: 40px;
+    border-radius: 20px;
+    width: 190px;
+    cursor: pointer;
+    border: none;
+    margin-right: 20px;
+
+}
+.Sign{
+    background-color: rgb(46, 164, 79);
+    color: white;
+    border: none;
+    height: 40px;
+    width: 100px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: medium;
+    font-weight: bold;
+}
+.get{
+    background-color: rgb(121, 82, 179);
+    height: 40px;
+    width: 120px;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    border: none;
+    margin-right: 20px;
+    font-weight: bold;
+}
+.down{
+    background-color: rgba(255, 255, 255, 0.986);
+    height: 40px;
+    width: 100px;
+    border-color: black;
+    border-width: 1px;
+    border-radius: 2px;
+    font-weight: bold;
+    color: rgb(121, 109, 109);
+    margin-right: 20px;
+}
+.apply{
+    background-color: rgb(10, 102, 194);
+    height: 40px;
+    width: 220px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    margin-right: 20px;
+}
+.save{
+    background-color: white;
+    height: 40px;
+    width: 90px;
+    border-radius: 20px;
+    color: rgb(27, 109, 231);
+    border-color: rgb(27, 109, 231);
+    border-width: 1px;
+    font-weight: bold;
+    cursor: pointer;
+
+}

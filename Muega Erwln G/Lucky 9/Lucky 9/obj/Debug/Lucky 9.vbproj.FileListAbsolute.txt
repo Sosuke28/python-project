@@ -1,0 +1,12 @@
+C:\Users\muega\Desktop\Muega Erwln G\Lucky 9\Lucky 9\bin\Debug\Lucky 9.exe.config
+C:\Users\muega\Desktop\Muega Erwln G\Lucky 9\Lucky 9\bin\Debug\Lucky 9.exe
+C:\Users\muega\Desktop\Muega Erwln G\Lucky 9\Lucky 9\bin\Debug\Lucky 9.pdb
+C:\Users\muega\Desktop\Muega Erwln G\Lucky 9\Lucky 9\bin\Debug\Lucky 9.xml
+C:\Users\muega\Desktop\Muega Erwln G\Lucky 9\Lucky 9\obj\Debug\Lucky 9.vbproj.AssemblyReference.cache
+C:\Users\muega\Desktop\Muega Erwln G\Lucky 9\Lucky 9\obj\Debug\Lucky_9.Form1.resources
+C:\Users\muega\Desktop\Muega Erwln G\Lucky 9\Lucky 9\obj\Debug\Lucky_9.Resources.resources
+C:\Users\muega\Desktop\Muega Erwln G\Lucky 9\Lucky 9\obj\Debug\Lucky 9.vbproj.GenerateResource.cache
+C:\Users\muega\Desktop\Muega Erwln G\Lucky 9\Lucky 9\obj\Debug\Lucky 9.vbproj.CoreCompileInputs.cache
+C:\Users\muega\Desktop\Muega Erwln G\Lucky 9\Lucky 9\obj\Debug\Lucky 9.exe
+C:\Users\muega\Desktop\Muega Erwln G\Lucky 9\Lucky 9\obj\Debug\Lucky 9.xml
+C:\Users\muega\Desktop\Muega Erwln G\Lucky 9\Lucky 9\obj\Debug\Lucky 9.pdb

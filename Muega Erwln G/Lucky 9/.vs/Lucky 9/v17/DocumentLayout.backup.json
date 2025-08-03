@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\muega\\Desktop\\Muega Erwln G\\Lucky 9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C4BFFF10-6976-4EE2-A20F-49527FD02104}|Lucky 9\\Lucky 9.vbproj|c:\\users\\muega\\desktop\\muega erwln g\\lucky 9\\lucky 9\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{C4BFFF10-6976-4EE2-A20F-49527FD02104}|Lucky 9\\Lucky 9.vbproj|solutionrelative:lucky 9\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4BFFF10-6976-4EE2-A20F-49527FD02104}|Lucky 9\\Lucky 9.vbproj|C:\\Users\\muega\\Desktop\\Muega Erwln G\\Lucky 9\\lucky 9\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C4BFFF10-6976-4EE2-A20F-49527FD02104}|Lucky 9\\Lucky 9.vbproj|solutionrelative:lucky 9\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\muega\\Desktop\\Muega Erwln G\\Lucky 9\\Lucky 9\\Form1.vb",
+              "RelativeDocumentMoniker": "Lucky 9\\Form1.vb",
+              "ToolTip": "C:\\Users\\muega\\Desktop\\Muega Erwln G\\Lucky 9\\Lucky 9\\Form1.vb",
+              "RelativeToolTip": "Lucky 9\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-11-14T03:01:37.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\muega\\Desktop\\Muega Erwln G\\Lucky 9\\Lucky 9\\Form1.vb",
+              "RelativeDocumentMoniker": "Lucky 9\\Form1.vb",
+              "ToolTip": "C:\\Users\\muega\\Desktop\\Muega Erwln G\\Lucky 9\\Lucky 9\\Form1.vb [Design]",
+              "RelativeToolTip": "Lucky 9\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-11-14T02:49:37.2Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

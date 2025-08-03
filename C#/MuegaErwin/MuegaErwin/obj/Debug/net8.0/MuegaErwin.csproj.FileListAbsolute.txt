@@ -1,0 +1,14 @@
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\bin\Debug\net8.0\MuegaErwin.exe
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\bin\Debug\net8.0\MuegaErwin.deps.json
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\bin\Debug\net8.0\MuegaErwin.runtimeconfig.json
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\bin\Debug\net8.0\MuegaErwin.dll
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\bin\Debug\net8.0\MuegaErwin.pdb
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\obj\Debug\net8.0\MuegaErwin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\obj\Debug\net8.0\MuegaErwin.AssemblyInfoInputs.cache
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\obj\Debug\net8.0\MuegaErwin.AssemblyInfo.cs
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\obj\Debug\net8.0\MuegaErwin.csproj.CoreCompileInputs.cache
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\obj\Debug\net8.0\MuegaErwin.dll
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\obj\Debug\net8.0\refint\MuegaErwin.dll
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\obj\Debug\net8.0\MuegaErwin.pdb
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\obj\Debug\net8.0\MuegaErwin.genruntimeconfig.cache
+C:\Users\muega\Desktop\C#\MuegaErwin\MuegaErwin\obj\Debug\net8.0\ref\MuegaErwin.dll
